@@ -1,0 +1,25 @@
+# env
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# db
+*.db
+
+# node
+node_modules/
+frontend-web/node_modules/
+
+# build
+build/
+dist/
+
+# misc
+.DS_Store
